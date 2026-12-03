@@ -1,0 +1,8 @@
+{
+  "name": "Remix Smart Grade Manager — SDN 02 Sungai Kunyit",
+  "description": "Aplikasi Administrasi Guru SD untuk pengolahan nilai siswa otomatis, pembobotan, normalisasi, peringkat, analisis KKTP, ekspor Excel multi-sheet, dan cetak A4/F4.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
